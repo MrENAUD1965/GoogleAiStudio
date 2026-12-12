@@ -1,0 +1,8 @@
+{
+  "name": "R1 Crownfall 3D Checkers",
+  "description": "Immersive 3D tabletop checkers with spring physics, solo AI, real-time multiplayer rooms, and USB/PWA mobile installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
